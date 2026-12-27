@@ -1,0 +1,13 @@
+PMO OFFICE - PROJECT PLAN
+
+Project Name: Centralized Project Management
+Objective: Improve collaboration across distributed teams.
+
+Tasks:
+1. Create a centralized GitHub repository.
+2. Maintain project inventory.
+3. Track project activities.
+4. Synchronize updates with the global team.
+
+Status: In Progress
+
